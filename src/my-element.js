@@ -1,0 +1,9 @@
+import "./components/header.js";
+import "./components/footer.js";
+import "./pages/home.js";
+import "./components/card.js";
+import "./pages/direction.js";
+import "./pages/galery.js";
+import "./pages/acerca.js";
+import "./pages/contacto.js";
+import "./router/router.js";
